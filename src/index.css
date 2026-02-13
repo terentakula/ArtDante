@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Emblema+One&display=swap');
+@import "tailwindcss";
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: "Emblema One", system-ui;
+        color: white;
+        background-color: #1b1b1b;
+    }
+    ::-webkit-scrollbar {
+        width: 0;
+    }
+    .menu {
+        clip-path: inset(0% 0% 100% 0% round 0%);
+    }
+}
+
+
+@layer components {
+
+    .wrapper {
+        overflow-y: scroll;
+        scroll-snap-type: y mandatory;
+        max-height: 100vh;
+    }
+
+    .shape {
+        background: linear-gradient(rgb(231, 49, 49) 0% , rgb(187, 127, 58) 76%, rgba(252,252,252,1) 100%);
+        border-radius: 25rem 25rem 0 0;
+        opacity: 0.7;
+    }
+    .glass-btn {
+        background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0));
+        box-shadow: 0 4px 30px rgb(0, 0, 0);
+        backdrop-filter: blur(14px);
+    }
+    .shape-cercle{
+        background: linear-gradient(rgb(231, 49, 49) 0% , rgb(187, 127, 58) 76%, rgba(252,252,252,1) 100%);
+        opacity: 0.7;
+        z-index: -1;
+        border-radius: 50%;
+        filter: blur(12px);
+    }
+    .link {
+        @apply text-5xl hover:text-orange-500;
+    }
+}
